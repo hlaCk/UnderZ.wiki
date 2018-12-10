@@ -12,8 +12,8 @@ Code:
 ```js 
 
 var x = 12;
-var y = "a";
-var ex1 = [1, "a"];
+var y = 'a';
+var ex1 = [1, 'a'];
 var ex2 = [1, 2];
 
 _z.isNumber(x); // True
