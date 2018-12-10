@@ -1,8 +1,8 @@
 # Variable
 
-## Check if number (Variable) 
+## Checks if number (Variable) 
 
-1. **obj**: Object
+1. **obj**: Variable
 
 Return: 
 
