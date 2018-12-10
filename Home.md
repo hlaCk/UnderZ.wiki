@@ -7,3 +7,31 @@
 > rewrite and rewrite, until making it right
 
 _hard coder_
+
+# How to include the library in your project
+1. Get the library file [_z.js](https://github.com/hlaCk/UnderZ/blob/master/_z.js) and place it in your project folder.
+2. Include the library in your html file inside `<head>` tag, **better if it is The First JavaScript Include**: 
+```html
+<script type="text/javascript" src="_z.js"></script>
+```
+3. Done!.
+
+# How to initiates code when the library start
+1. Edit the `script` tag and add `underZ` to it:
+```html
+<script type="text/javascript" src="_z.js" underZ></script>
+```
+2. Type your code insite the tag:
+```html
+<script type="text/javascript" src="_z.js" underZ>
+// add variable to library
+_z.var = [ "data", 123 ];
+// edit the `var` variable
+_z.var["data2"] = { "char": 'c', "num": 9 };
+
+// clone the library to new var
+$ = _z;
+</script>
+```
+3. When the page loads the library your code will be executed imeditly, even if the page not ready.
+
