@@ -16,12 +16,12 @@ _hard coder_
 ```
 3. Done!.
 
-# How to initiates code when the library start
+# How to initiate the code when the library starts
 1. Edit the `script` tag and add `underZ` to it:
 ```html
 <script type="text/javascript" src="_z.js" underZ></script>
 ```
-2. Type your code insite the tag:
+2. Type your code inside the tag:
 ```html
 <script type="text/javascript" src="_z.js" underZ>
 // add variable to library
@@ -33,5 +33,5 @@ _z.var["data2"] = { "char": 'c', "num": 9 };
 $ = _z;
 </script>
 ```
-3. When the page loads the library your code will be executed imeditly, even if the page not ready.
+3. When the page loads the library your code will be executed immediately, even if the page is not ready.
 
