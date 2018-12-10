@@ -39,5 +39,5 @@ $ = _z;
 </script>
 </head>
 ```
-3. When the page loads the library your code will be executed immediately, even if the page is not ready.
+3. When the page loads the library, your code will be executed immediately; even if the page is not ready.
 
