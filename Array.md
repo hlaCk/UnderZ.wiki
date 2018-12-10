@@ -3,9 +3,11 @@
 ## Initializes an array with (Variable) as its 0th element
 
 Arguments: 
+
 1.**Obj**: Variable 
 
-Return: 
+Return:
+ 
 **Array**
 
 Code: 
