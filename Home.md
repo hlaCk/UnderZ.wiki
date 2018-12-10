@@ -17,7 +17,7 @@ _hard coder_
 3. Done!.
 
 # How to initiate the code when the library starts
-1. Edit the `script` tag and add `underZ` to it:
+1. Edit the `script` tag and add `underZ` attribute to it:
 ```html
 <script type="text/javascript" src="_z.js" underZ></script>
 ```
