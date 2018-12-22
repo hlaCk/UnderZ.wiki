@@ -1,12 +1,15 @@
 # UnderZ JS Library Wiki
-## Huge Library,
-* Must be **easier**.
+## A tiny Library With huge use.
+### Built to be:
+1. **Easier** to use with each call.
+2. **Resources friendly**, _shouldn't eat all your cake_.
+3. **Optimized performance**, each call should execute and finish ASAP.
 
-* Should be **faster**.
+> Write and rewrite until it is right. _By: **hard coder**_
 
-> rewrite and rewrite, until making it right
 
-_hard coder_
+***
+
 
 # How to include the library in your project
 1. Get the library file [_z.js](https://github.com/hlaCk/UnderZ/blob/master/_z.js) and place it in your project folder.
@@ -17,6 +20,9 @@ _hard coder_
 </head>
 ```
 3. Done!.
+
+***
+
 
 # How to initiate the code when the library starts
 1. Edit the `script` tag and add `underZ` attribute to it:
