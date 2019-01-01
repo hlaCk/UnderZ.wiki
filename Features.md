@@ -5,6 +5,15 @@
 
 ***
 
+# Page Content:
+* [Javascript changes](https://github.com/hlaCk/UnderZ/wiki/Features#javascript-changes)
+* * [Function's](https://github.com/hlaCk/UnderZ/wiki/Features#functions-)
+* * * [callSelf]()
+
+> * []()
+
+***
+
 ## Javascript changes
 
 ***
@@ -13,7 +22,7 @@
 
 ***
 
-1. **callSelf**:
+### 1. **callSelf**:
 
 Apply `.apply` on Function with the same Function as context, [_Optional_] with arguments.
 > Return: _**Context Return**_.
@@ -35,7 +44,7 @@ myFunction.callSelf("Hello", "World"); // "Test: Hello World"
 
 ***
 
-2. **bindSelf**:
+### 2. **bindSelf**:
 
 Apply `.bind` on Function with the same Function as context, [_Optional_] with arguments.
 > Return: _**Function**_ of new Context.
@@ -58,7 +67,7 @@ myFunction.value = "Test: ";
 
 ***
 
-1. **each**:
+### 1. **each**:
 
 Iterate over an object, executing a function for each value.
 > Return: _**Object**_ same object after applying the change.
@@ -75,7 +84,7 @@ obj.each(callback); // {user: "admin", password: "123", counter: 2}
 
 ***
 
-2. **getType**:
+### 2. **getType**:
 
 Get type of value.
 > Return: _**String**_ the type of given value (lowerCase).
@@ -92,7 +101,7 @@ Get type of value.
 
 ***
 
-3. **isType**:
+### 3. **isType**:
 
 Check type of value.
 > Return: _**Boolean**_ is type of Object = given value.
@@ -112,7 +121,7 @@ Check type of value.
 
 ***
 
-1. **pushSetter**:
+### 1. **pushSetter**:
 
 Add a new item to an array.
 > Return: _**new item type**_ new item.
@@ -128,7 +137,7 @@ arr.pushSetter = "test"; // "test" new value add. arr = [ "user", "password", "1
 
 ***
 
-2. **unique**:
+### 2. **unique**:
 
 Array with unique values, [_Optional_] key in Object (the values must be objects).
 > Return: _**Array**_ after the change.
@@ -144,7 +153,7 @@ Array with unique values, [_Optional_] key in Object (the values must be objects
 
 ***
 
-3. **add**:
+### 3. **add**:
 
 Push each argument in the array.
 > Return: _**Number**_ new array length.
@@ -160,7 +169,7 @@ Push each argument in the array.
 
 ***
 
-4. **inArray**:
+### 4. **inArray**:
 
 Search for a specified value within an array.
 > Return: _**Number**_ value index or -1 if not found.
@@ -175,7 +184,7 @@ Search for a specified value within an array.
 
 ***
 
-5. **remove**:
+### 5. **remove**:
 
 Remove an item/s from the array.
 > Return: _**Number**_ new array length.
@@ -193,7 +202,7 @@ Remove an item/s from the array.
 
 ***
 
-6. **removeAll**:
+### 6. **removeAll**:
 
 Remove all values that match the given value.
 > Return: _**Array**_ new array.
@@ -206,7 +215,7 @@ Remove all values that match the given value.
 
 ***
 
-7. **extend**:
+### 7. **extend**:
 
 Merage all objects in array to first object using `_z.extend`.
 > When feature is **not disabled**:
@@ -272,7 +281,7 @@ _z.testFunc;  // undefined.
 
 ***
 
-8. **mix**:
+### 8. **mix**:
 
 Merage all objects in array to first object using `_z.mix`.
 > Return: _**Object**_ First object in the array.
@@ -334,7 +343,7 @@ _z.testFunc;  // undefined.
 
 ***
 
-1. **replaceArray**:
+### 1. **replaceArray**:
 
 Search a string for a specified value, replace it with a specified value.
 > Return: _**String**_ string with replaced values.
@@ -352,7 +361,7 @@ str.replaceArray( "Test:" ); // " UnderZ is JS Library."
 
 ***
 
-2. **replaceAll**:
+### 2. **replaceAll**:
 
 Search a string for a specified value/s, replace it with specified value/s.
 > Return: _**String**_ string with replaced values.
