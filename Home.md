@@ -1,3 +1,8 @@
+# This repo is no longer updated
+# Please visit [UnderZ](https://github.com/mPhpMaster/UnderZ)
+
+***
+
 # UnderZ JS Library Wiki
 ## A tiny Library With huge use.
 ### Built to be:
